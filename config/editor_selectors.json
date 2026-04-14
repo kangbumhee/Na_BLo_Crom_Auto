@@ -1,0 +1,214 @@
+{
+  "title": {
+    "action": "type",
+    "selectors": [
+      "p.se-text-paragraph:has(span.se-fs32)",
+      "p.se-text-paragraph:has(span.__se_placeholder)",
+      "span.__se_placeholder",
+      "p.se-text-paragraph.se-text-paragraph-align-left"
+    ]
+  },
+  "body": {
+    "action": "type",
+    "selectors": [
+      "div.se-module-text p.se-text-paragraph",
+      "div.se-module.se-module-text p.se-text-paragraph",
+      "div.se-module-text",
+      "[contenteditable='true']"
+    ]
+  },
+  "insertPointMarker": {
+    "action": "click",
+    "selectors": [
+      "span.se-insert-point-marker-icon"
+    ]
+  },
+  "insertQuotationMenu": {
+    "action": "click",
+    "selectors": [
+      "button.se-insert-menu-button-quotation[data-key='quotation']",
+      "button[data-group='insertMenu'][data-key='quotation']",
+      "button.se-insert-menu-button-quotation",
+      "button[data-name='quotation']"
+    ]
+  },
+  "insertQuotationLine": {
+    "action": "click",
+    "selectors": [
+      "button.se-insert-menu-sub-panel-button-quotation-quotation_line",
+      "button[class*='quotation_line']"
+    ]
+  },
+  "insertImageMenu": {
+    "action": "click",
+    "selectors": [
+      "button.se-insert-menu-button-image[data-key='image']",
+      "button[data-group='insertMenu'][data-key='image']",
+      "button.se-insert-menu-button-image",
+      "button[data-name='image']",
+      "button.se-image-toolbar-button[data-name='image']",
+      "button[data-log='dot.img']"
+    ]
+  },
+  "imageResizeToggle": {
+    "action": "click",
+    "selectors": [
+      "button.se-resizing-toolbar-button[data-name='image-resizing']",
+      "button[data-group='propertyToolbar'][data-name='image-resizing']",
+      "button.se-property-toolbar-custom-layer-button[data-name='image-resizing']"
+    ]
+  },
+  "imageResizeWidthInput": {
+    "action": "type",
+    "selectors": [
+      "input.se-custom-layer-resizing-width-input",
+      ".se-custom-layer-resizing-input-width input",
+      "input[data-role='width']",
+      "input[type='number'][name='width']",
+      ".se-custom-layer-resizing input[type='number']"
+    ]
+  },
+  "imageResizeApplyButton": {
+    "action": "click",
+    "selectors": [
+      "button.se-custom-layer-resizing-apply-button[data-role='confirm']",
+      "button.se-custom-layer-resizing-apply-button",
+      "button[data-log='prt.qsizeok']"
+    ]
+  },
+  "imageArrangementFitButton": {
+    "action": "click",
+    "selectors": [
+      "button.se-object-arrangement-fit-toolbar-button[data-value='fit']",
+      "button[data-group='contextToolbar'][data-name='content-mode-without-pagefull'][data-value='fit']",
+      "button.se-context-toolbar-group-toggle-button.se-object-arrangement-fit-toolbar-button",
+      "button[data-log='ct.arrfit']"
+    ]
+  },
+  "textFormatOpen": {
+    "action": "click",
+    "selectors": [
+      "button.se-text-format-toolbar-button[data-name='text-format']",
+      "button[data-group='propertyToolbar'][data-name='text-format']",
+      "button.se-property-toolbar-label-select-button[data-name='text-format']"
+    ]
+  },
+  "textFormatBodyOption": {
+    "action": "click",
+    "selectors": [
+      "button.se-toolbar-option-text-format-text-button[data-value='text']",
+      "button[data-group='propertyToolbar'][data-name='text-format'][data-value='text']"
+    ]
+  },
+  "fontSizeOpen": {
+    "action": "click",
+    "selectors": [
+      "button.se-font-size-code-toolbar-button[data-name='font-size']",
+      "button[data-group='propertyToolbar'][data-name='font-size']",
+      "button.se-property-toolbar-label-select-button[data-name='font-size']"
+    ]
+  },
+  "fontSize19Option": {
+    "action": "click",
+    "selectors": [
+      "button.se-toolbar-option-font-size-code-fs19-button[data-value='fs19']",
+      "button[data-group='propertyToolbar'][data-name='font-size'][data-value='fs19']"
+    ]
+  },
+  "boldButton": {
+    "action": "click",
+    "selectors": [
+      "button.se-bold-toolbar-button[data-name='bold']",
+      "button[data-group='propertyToolbar'][data-name='bold']"
+    ]
+  },
+  "popupCloseButtons": {
+    "action": "click",
+    "selectors": [
+      "button[aria-label*='닫기']",
+      "button[class*='close']",
+      ".layer_popup__i0QOY button[aria-label*='닫기']"
+    ]
+  },
+  "draftCancelButton": {
+    "action": "click",
+    "selectors": [
+      "button.se-popup-button.se-popup-button-cancel",
+      ".se-popup-container.__se-pop-layer button.se-popup-button-cancel",
+      ".se-popup-button-container button.se-popup-button-cancel"
+    ]
+  },
+  "linkButton": {
+    "action": "click",
+    "selectors": [
+      "button.se-oglink-toolbar-button[data-name='oglink']",
+      "button[data-group='documentToolbar'][data-name='oglink']"
+    ]
+  },
+  "linkUrlInput": {
+    "action": "type",
+    "selectors": [
+      "input.se-popup-oglink-input[type='url']",
+      "input.se-popup-oglink-input",
+      ".se-popup-container input[type='url']",
+      "input[type='url'][placeholder*='URL']"
+    ]
+  },
+  "linkSearchButton": {
+    "action": "click",
+    "selectors": [
+      "button.se-popup-oglink-button[data-log='pog.search']",
+      "button.se-popup-oglink-button"
+    ]
+  },
+  "linkConfirmButton": {
+    "action": "click",
+    "selectors": [
+      "button.se-popup-button-confirm",
+      "button[data-log='pog.ok']"
+    ]
+  },
+  "loginIdInput": {
+    "action": "type",
+    "selectors": [
+      "input#id"
+    ]
+  },
+  "loginPasswordInput": {
+    "action": "type",
+    "selectors": [
+      "input#pw"
+    ]
+  },
+  "loginButton": {
+    "action": "click",
+    "selectors": [
+      "button[type='submit']"
+    ]
+  },
+  "publishOpenButton": {
+    "action": "click",
+    "selectors": [
+      "button.publish_btn__m9KHH[data-click-area='tpb.publish']"
+    ]
+  },
+  "saveDraftButton": {
+    "action": "click",
+    "selectors": [
+      "button.save_btn__bzc5B[data-click-area='tpb.save']",
+      ".save_btn_area__Qo0W7 button.save_btn__bzc5B"
+    ]
+  },
+  "publishButton": {
+    "action": "click",
+    "selectors": [
+      "button[data-testid='seOnePublishBtn']"
+    ]
+  },
+  "tagInput": {
+    "action": "type",
+    "selectors": [
+      "#tag-input"
+    ]
+  }
+}

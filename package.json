@@ -1,0 +1,17 @@
+{
+  "name": "naver-blog-automation-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "main": "src/main.js",
+  "dependencies": {
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "iconv-lite": "^0.6.3",
+    "lucide-react": "^0.577.0",
+    "playwright": "^1.52.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "sharp": "^0.34.5",
+    "tailwind-merge": "^3.5.0"
+  }
+}
